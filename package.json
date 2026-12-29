@@ -1,0 +1,9 @@
+{
+  "name": "mi-historia-nuestro-legado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Un regalo navideño: portada, historia, carta, recuerdos y sorpresa final.",
+  "scripts": {
+    "start": "node serve.cjs"
+  }
+}
